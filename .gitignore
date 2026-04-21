@@ -1,0 +1,7 @@
+data
+outputs/metrics/*.parquet
+outputs/models
+**/__pycache__/
+**/**/__pycache__/
+venv/
+sector_etf_momentum.egg-info

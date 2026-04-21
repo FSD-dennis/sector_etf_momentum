@@ -1,0 +1,41 @@
+{
+  "classification": {
+    "accuracy": 0.38203592814371257,
+    "balanced_accuracy": 0.3440686767066355,
+    "macro_f1": 0.34414994259945164,
+    "weighted_f1": 0.3723666058257671,
+    "macro_precision": 0.3599636678518201,
+    "macro_recall": 0.3440686767066355,
+    "underperform_precision": 0.3914233576642336,
+    "underperform_recall": 0.4307228915662651,
+    "underperform_f1": 0.4101338432122371,
+    "neutral_precision": 0.29545454545454547,
+    "neutral_recall": 0.15725806451612903,
+    "neutral_f1": 0.20526315789473684,
+    "outperform_precision": 0.3930131004366812,
+    "outperform_recall": 0.4442250740375123,
+    "outperform_f1": 0.4170528266913809,
+    "confusion_matrix": [
+      [
+        429,
+        94,
+        473
+      ],
+      [
+        196,
+        78,
+        222
+      ],
+      [
+        471,
+        92,
+        450
+      ]
+    ]
+  },
+  "ranking": {
+    "top1_hit_rate": 0.3313373253493014,
+    "mean_daily_spearman": -0.049500998003992026,
+    "ndcg_at_5": -1.302723753325156
+  }
+}
